@@ -9,7 +9,7 @@ type LogoProps = {
 
 export function Logo({ className, href = '/' }: LogoProps) {
   return (
-    <Link href={href} className={cn("flex items-center gap-2 text-xl font-bold font-headline text-primary-foreground", className)}>
+    <Link href={href} className={cn("flex items-center gap-2 text-lg font-semibold", className)}>
       <ShoppingBag className="h-6 w-6 text-accent" />
       <span className="text-primary-foreground">DynaStore</span>
     </Link>
